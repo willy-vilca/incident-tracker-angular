@@ -22,5 +22,7 @@ export class App {
  seleccionar(producto: Producto) {
  this.productoSeleccionado = producto;
  }
+
+ //Agregar Validators.required y Validators.minLength al campo título.
 }
 
